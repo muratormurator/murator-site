@@ -1,0 +1,22 @@
+:root {
+  --brand-black: #000000;
+  --brand-red: #C8102E;
+  --muted: #666666;
+  --container-width: 1100px;
+}
+* { box-sizing: border-box; }
+body { color: var(--brand-black); font-family: system-ui, Arial, sans-serif; margin:0; background:#fff; }
+.container { max-width: var(--container-width); margin: 0 auto; padding: 1rem; }
+.header-inner, .footer-inner { display:flex; align-items:center; justify-content:space-between; gap:1rem; }
+.logo { height:40px; }
+.site-header { border-bottom:1px solid #eee; padding: 0.6rem 0; }
+.site-footer { border-top:1px solid #eee; padding: 0.6rem 0; margin-top:2rem; }
+.hero { padding: 3rem 0; background: #fff; }
+.hero h1 { font-size:2rem; margin:0 0 .5rem 0; }
+.lead { color:var(--muted); margin-bottom:1rem; }
+.btn { background:var(--brand-red); color:#fff; padding:.6rem 1rem; border-radius:4px; text-decoration:none; }
+nav a { margin-right: 1rem; color:var(--brand-black); text-decoration:none; }
+.contacts { font-size:0.9rem; }
+.services .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; margin-top:1rem; }
+.card { border:1px solid #eee; padding:1rem; border-radius:6px; background:#fff; }
+a { color: var(--brand-red); }

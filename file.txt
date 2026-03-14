@@ -1,0 +1,2 @@
+# Murator - Simple Astro site
+Прост сайт за Murator (строителна фирма). Качете в GitHub и деплойнете в Vercel.

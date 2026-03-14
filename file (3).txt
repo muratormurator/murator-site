@@ -1,0 +1,82 @@
+---
+---
+<!doctype html>
+<html lang="bg">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Murator — строителство и довършителни работи</title>
+    <meta name="description" content="Murator предлага интериорни проекти и довършителни работи, както и строителство от изкоп до ключ. Свържете се за оферта." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <img src="/logo.svg" alt="Murator" class="logo" />
+        </div>
+        <nav class="nav">
+          <a href="/">Начало</a>
+          <a href="#services">Услуги</a>
+          <a href="#about">За нас</a>
+          <a href="/contact">Контакти</a>
+        </nav>
+        <div class="contacts">
+          <a href="tel:0884046362">0884046362</a> /
+          <a href="tel:0899872626">0899872626</a>
+          <a href="mailto:offie.murator@gmail.com" class="email">offie.murator@gmail.com</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container">
+        <h1>Murator — качествено строителство за всеки проект</h1>
+        <p class="lead">Интериорни проекти и довършителни работи; строителство от изкоп до ключ. Професионално, бързо и коректно.</p>
+        <a href="/contact" class="btn">Свържете се</a>
+      </div>
+    </section>
+
+    <!-- УСЛУГИ -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2>Услуги</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Интериорни проекти и довършителни работи</h3>
+            <p>Дизайн и изпълнение на интериори, фини довършителни дейности и довеждане до “ключ”.</p>
+          </article>
+          <article class="card">
+            <h3>Строителство от изкоп до ключ</h3>
+            <p>Комплексно изпълнение — от план и изкопни работи до груб строеж и довършване.</p>
+          </article>
+          <article class="card">
+            <h3>Допълнителни услуги</h3>
+            <p>Ел/ВИК инсталации, изолации, фасадни и покривни работи.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ЗА НАС -->
+    <section id="about" class="about">
+      <div class="container">
+        <h2>За нас</h2>
+        <p>Murator е професионален строителен екип с богат опит в интериорни проекти и цялостно строителство. Комбинираме качествени материали и прецизно изпълнение, за да гарантираме дълготрайни резултати и безпроблемен процес за клиента.</p>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <p>&copy; Murator — Всички права запазени.</p>
+        </div>
+        <div class="footer-right">
+          <p>Тел: <a href="tel:0884046362">0884046362</a> / <a href="tel:0899872626">0899872626</a></p>
+          <p>Email: <a href="mailto:offie.murator@gmail.com">offie.murator@gmail.com</a></p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
